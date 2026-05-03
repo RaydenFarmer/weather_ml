@@ -2,6 +2,8 @@
 
 Curated ML repo containing only the final tuned V2 storm model artifact and the code path used to train it.
 
+Short project description: AI to predict storms within 75 km and a 1-3 hour time range.
+
 ## What This Repo Keeps
 
 Code used for the final V2 training path:
