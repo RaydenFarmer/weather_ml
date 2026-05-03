@@ -1,0 +1,31 @@
+# Curated repo: keep only the final tuned V2 model and the code path used to train it.
+
+# Ignore everything by default
+/*
+
+# Keep repo metadata/docs
+!/.gitignore
+!/README.md
+
+# Keep the code path used for the final tuned V2 model
+!/severe_pipeline.py
+!/build_gulfsouth_v2_dataset.py
+!/prefetch_mrms_cache.py
+!/run_mrms_prefetch_chunked.py
+!/run_mrms_chunked.py
+!/run_nwp_chunked.py
+!/train_production_aligned_v2.py
+!/tune_production_aligned_v2_policy.py
+!/test_close_on_arrival_strategy.py
+
+# Keep only the single best tuned V2 model artifact
+!/artifacts/
+/artifacts/*
+!/artifacts/severe_pipeline/
+/artifacts/severe_pipeline/*
+!/artifacts/severe_pipeline/run_production_aligned_v2_r75_w1_3_policy_tuned/
+/artifacts/severe_pipeline/run_production_aligned_v2_r75_w1_3_policy_tuned/*
+!/artifacts/severe_pipeline/run_production_aligned_v2_r75_w1_3_policy_tuned/surface_plus_nwp_dbz_production_model_alert_tuned_balanced.joblib
+
+# Never track nested application repos
+/repos/
